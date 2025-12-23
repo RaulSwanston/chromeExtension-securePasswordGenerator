@@ -1,0 +1,13 @@
+{
+  "generate_password": "Generate Password",
+  "copy": "Copy",
+  "settings": "Settings",
+  "save_locally": "Save locally",
+  "save_cloud": "Save to cloud",
+  "language": "Language",
+  "length": "Length",
+  "include_symbols": "Include symbols",
+  "include_numbers": "Include numbers",
+  "include_uppercase": "Include uppercase",
+  "include_lowercase": "Include lowercase"
+}

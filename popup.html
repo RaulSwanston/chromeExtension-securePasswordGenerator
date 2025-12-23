@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SecurePass</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <h1 data-i18n="generate_password">Generate Password</h1>
+    <input type="text" id="passwordField" readonly />
+    <button id="generateBtn" data-i18n="generate_password">Generate</button>
+    <button id="copyBtn" data-i18n="copy">Copy</button>
+
+    <h2 data-i18n="settings">Settings</h2>
+    <label><input type="checkbox" id="symbols" checked /> <span data-i18n="include_symbols"></span></label>
+    <label><input type="checkbox" id="numbers" checked /> <span data-i18n="include_numbers"></span></label>
+    <label><input type="checkbox" id="uppercase" checked /> <span data-i18n="include_uppercase"></span></label>
+    <label><input type="checkbox" id="lowercase" checked /> <span data-i18n="include_lowercase"></span></label>
+
+    <label><span data-i18n="length">Length:</span>
+      <input type="number" id="length" min="8" max="32" value="16" />
+    </label>
+
+    <label>
+      <input type="checkbox" id="cloudSwitch" />
+      <span data-i18n="save_cloud"></span>
+    </label>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
